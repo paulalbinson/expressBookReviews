@@ -94,8 +94,8 @@ production environment you are advised to change this to `node index.js` to remo
 demand, such as via a git hook when you push new code to the main branch.
 
 ## Live Example
-You may test out this API via a live server at https://demos.paulalbinson.com/node-demos/express-book-reviews/ 
+You may test out this API via a live server at https://apis.paulalbinson.com/node-demos/express-book-reviews/ 
 appending the routes as needed. Thus, a direct GET call to this path gets the root endpoint that retrieves all books, 
-with https://demos.paulalbinson.com/node-demos/express-book-reviews/isbn/1 used to retrieve the book with the ISBN of 1, 
+with https://apis.paulalbinson.com/node-demos/express-book-reviews/isbn/1 used to retrieve the book with the ISBN of 1, 
 and so on. Naturally adjust the HTTP method as necessary for the desired endpoint action as outlined in the tables above.   
 
