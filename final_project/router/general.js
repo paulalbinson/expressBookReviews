@@ -169,7 +169,7 @@ public_users.get('/review/:isbn', function (req, res) {
 async function getListOfBooks() {
     try {
         const response = await axios.get(
-            "https://demos.paulalbinson.com/node-demos/express-book-reviews/"
+            "https://apis.paulalbinson.com/demos/node/express-book-reviews/"
         );
         console.log(JSON.stringify(response.data, null, 4));
     } catch (error) {
@@ -189,7 +189,7 @@ async function getListOfBooks() {
 async function getBookByISBN(isbn) {
     try {
         const response = await axios.get(
-            `https://demos.paulalbinson.com/node-demos/express-book-reviews/isbn/${isbn}`
+            `https://apis.paulalbinson.com/demos/node/express-book-reviews/isbn/${isbn}`
         );
         console.log(JSON.stringify(response.data, null, 4));
     } catch (error) {
@@ -203,7 +203,7 @@ async function getBookByISBN(isbn) {
 async function getBookByAuthor(author) {
     try {
         const response = await axios.get(
-            `https://demos.paulalbinson.com/node-demos/express-book-reviews/author/${author}`
+            `https://apis.paulalbinson.com/demos/node/express-book-reviews/author/${author}`
         );
         console.log(JSON.stringify(response.data, null, 4));
     } catch (error) {
@@ -217,7 +217,7 @@ async function getBookByAuthor(author) {
 async function getBookByTitle(title) {
     try {
         const response = await axios.get(
-            `https://demos.paulalbinson.com/node-demos/express-book-reviews/title/${title}`
+            `https://apis.paulalbinson.com/demos/node/express-book-reviews/title/${title}`
         );
         console.log(JSON.stringify(response.data, null, 4));
     } catch (error) {
