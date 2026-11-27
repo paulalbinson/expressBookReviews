@@ -93,7 +93,7 @@ regd_users.put("/auth/review/:isbn", (req, res) => {
                 return res.status(201).json({message: "Review added for the book with the ISBN of " + isbn + "."});
             }
         } else {
-            return res.status(404).json({message: "No book found with the ISBN '" + isbn + "' to get reviews for."});
+            return res.status(404).json({message: "No book found with the ISBN '" + isbn + "' to update."});
         }
     } else {
         return res.status(400).json({message: "No review submitted"});
