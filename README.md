@@ -1,9 +1,8 @@
 # Express Book Reviews API Example
-This is a REST API example built with Node.js and Express for a book catalogue and text reviews. A web front end can use the API to browse the sample catalogue, look up books by identifier, author or title, and display reviews. The API can also register and sign in readers so they can create, update or delete their own reviews. Together, these endpoints demonstrate Create, Read, Update and Delete (CRUD) operations on book reviews.
+This is a REST API example for a book catalogue and user reviews built with Node.js and Express. A web front end can use the API to browse the book catalogue, look up books by ISBN, author or title, and retrieve book reviews by ISBN. The API can also register and sign in users so they can create, update or delete their own reviews. Together, these endpoints demonstrate Create, Read, Update and Delete (CRUD) operations. 
 
 The project began as an assessment for the Developing Back-End Apps with Node.js and Express course
-within the IBM Full Stack Software Developer Professional Certificate on Coursera. Building on an incomplete skeleton
-code provided for the assessment, I developed this into a full API to support the desired features as outlined below. The task involved:
+within the IBM Full Stack Software Developer Professional Certificate on Coursera. Building on incomplete supplied skeleton code, I developed and tested the full API to support the desired features as outlined below. The task involved:
  1. Creating APIs and performing CRUD operations on an Express server using Session & JWT authentication.
  2. Using Async/Await or Promises with Axios in Node.js.
  3. Creating and testing REST API endpoints
@@ -13,7 +12,7 @@ The completed code includes examples of calling the API from Node.js using Axios
 ## Features
 The API provides the following features and capabilities to allow users to:
  - Retrieve a list of all books available in the bookshop 
- - Search for specific books and retrieve their details based on the book’s ISBN code, author 
+ - Search for specific books and retrieve their details based on the book’s ISBN, author 
 names, and titles 
  - Retrieve reviews/comments for specified books 
  - Register a new bookshop customer account
@@ -24,7 +23,7 @@ names, and titles
  - Browse books and manage their own reviews concurrently with other users. 
 
 ## REST Endpoints
-The API is configured to run locally at `http://localhost:3002`. You may change this by modifying the PORT const variable.
+The API is configured to run locally at `http://localhost:3001`. You may change this by modifying the PORT const variable.
 
 ### Main Public Facing Endpoints - general.js (No Authentication Needed)
 These are defined in a genl_routes router (general.js - routes a general user can access) which is connected to the app 
@@ -83,7 +82,7 @@ Each user can have one review per book. A PUT request adds their review if none 
 
 ### Data Storage
 With this application being a demo of REST operations changes to data are not saved. Users and reviews are stored in 
-memory, and, therefore, registrations and review changes are lost when the server restarts. 
+memory, and, therefore, registrations and review changes are lost when the server restarts. An initial sample catalogue in a JSON object is included which can be adapted using the API calls.
 
 The sample dataset uses numeric book identifiers such as 1 and 2 in place of real ISBNs.
 
