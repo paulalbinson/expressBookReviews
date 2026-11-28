@@ -1,5 +1,5 @@
 # Express Book Reviews API Example
-This is a REST API built with Node.js and Express for a book catalogue and text reviews. A web front end can use the API to browse the sample catalogue, look up books by identifier, author or title, and display reviews. It can also register and sign in readers so they can create, update or delete their own reviews. Together, these endpoints demonstrate Create, Read, Update and Delete (CRUD) operations on book reviews.
+This is a REST API example built with Node.js and Express for a book catalogue and text reviews. A web front end can use the API to browse the sample catalogue, look up books by identifier, author or title, and display reviews. The API can also register and sign in readers so they can create, update or delete their own reviews. Together, these endpoints demonstrate Create, Read, Update and Delete (CRUD) operations on book reviews.
 
 The project began as an assessment for the Developing Back-End Apps with Node.js and Express course
 within the IBM Full Stack Software Developer Professional Certificate on Coursera. Building on an incomplete skeleton
