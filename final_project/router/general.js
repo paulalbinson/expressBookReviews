@@ -150,14 +150,12 @@ public_users.get('/review/:isbn', function (req, res) {
             });
         } else {
             return res.status(200).json({
-                message: "This book (ISBN '" + isbn + "') currently has no reviews.",
-                data: []
+                message: "This book (ISBN '" + isbn + "') currently has no reviews."
             });
         }
     } else {
         return res.status(200).json({
-            message: "No book found with the ISBN '" + isbn + "' to get reviews for.",
-            data: {}
+            message: "No book found with the ISBN '" + isbn + "' to get reviews for."
         });
     }
 });
