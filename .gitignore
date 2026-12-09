@@ -61,7 +61,15 @@ writable/uploads/*
 !writable/uploads/index.html
 
 writable/debugbar/*
+!/writable/debugbar/index.html
 
+#-------------------------
+# Logs
+#-------------------------
+/logs
+app/log/
+*.log
+npm-debug.log*
 php_errors.log
 
 #-------------------------
@@ -84,6 +92,16 @@ phpunit
 # Composer
 #-------------------------
 vendor/
+
+#-------------------------
+# Node
+#-------------------------
+node_modules/
+
+#-------------------------
+# NPM
+#-------------------------
+.npm-cache/
 
 #-------------------------
 # IDE / Development Files
@@ -116,16 +134,14 @@ nb-configuration.xml
 *.sublime-workspace
 *.sublime-project
 .phpintel
-/api/
 
 # Visual Studio Code
 .vscode/
 
-#others
+#-------------------------
+# Others
+#-------------------------
 /results/
 /phpunit*.xml
 /.phpunit.*.cache
-
-logs
-/app/log/
-/final_project/node_modules/
+.github/
